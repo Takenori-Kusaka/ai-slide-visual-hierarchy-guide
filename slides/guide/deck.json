@@ -1,0 +1,128 @@
+{
+  "title": "AI に作らせるスライドの主役",
+  "subtitle": [
+    "いちばん目立つ物を、題に合わせる頼み方。",
+    "測った結果つき"
+  ],
+  "subject": "AI に作らせるスライドで、どこを目立たせるかを、指示の文、チェック、人のどこで決めるか",
+  "author": {
+    "line": "日下 武紀 ／ Takenori Kusaka",
+    "name": "日下 武紀",
+    "links": []
+  },
+  "footer": "AI に作らせるスライドの主役｜2026-12 時点",
+  "refs": [
+    {
+      "key": "exp",
+      "label": "実測"
+    },
+    {
+      "key": "doc",
+      "label": "標準・研究・書籍"
+    },
+    {
+      "key": "own",
+      "label": "本ガイド"
+    }
+  ],
+  "titleMax": 34,
+  "density": {
+    "charsMax": 460
+  },
+  "signature": "ai-slide-visual-hierarchy / GUIDE",
+  "reader": {
+    "knownTerms": [
+      "WCAG",
+      "CLI",
+      "API",
+      "PR",
+      "AI",
+      "CI",
+      "PC",
+      "PDF",
+      "README",
+      "CLAUDE.md",
+      "CLAUDE",
+      "HTML",
+      "OS",
+      "BIZ UDP",
+      "BIZ",
+      "UDP",
+      "FONT",
+      "LINE",
+      "AFTER",
+      "JSON",
+      "SVG",
+      "PPTX"
+    ]
+  },
+  "coverFigure": {
+    "steps": [
+      {
+        "t": "主役を決める",
+        "kind": "machine"
+      },
+      {
+        "t": "AI が作る",
+        "kind": "machine"
+      },
+      {
+        "t": "チェック",
+        "kind": "machine"
+      },
+      {
+        "t": "人が見る",
+        "kind": "human"
+      }
+    ],
+    "gates": 0
+  },
+  "partStart": 0,
+  "parts": [
+    {
+      "file": "p00",
+      "part": "start"
+    },
+    {
+      "file": "p01",
+      "part": "base"
+    },
+    {
+      "file": "p02",
+      "part": "place"
+    },
+    {
+      "file": "p03",
+      "part": "ask"
+    },
+    {
+      "file": "p04",
+      "part": "check"
+    },
+    {
+      "file": "p05",
+      "part": "mark"
+    },
+    {
+      "file": "p06",
+      "part": "amount"
+    },
+    {
+      "file": "p07",
+      "part": "last"
+    },
+    {
+      "file": "p08",
+      "part": "notes"
+    }
+  ],
+  "accept": [
+    {
+      "rule": "SL16",
+      "parts": [
+        "p08"
+      ],
+      "reason": "付録は、必要な行だけを引いて読む表と出典の一覧。順に読む面ではない"
+    }
+  ]
+}

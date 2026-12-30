@@ -1,0 +1,6 @@
+{
+  "lint/policies/expressions.json": "手元のパスを見つけるための検索の式",
+  "scripts/slides/policies/expressions.json": "手元のパスを見つけるための検索の式",
+  "bench/make.py": "コンテナに渡さない環境変数の名前の一覧",
+  "runs/tools/tools-own-proposal-opus-r2-1/run.json": "作り手の AI が打ったコマンド。環境変数の名前だけ"
+}

@@ -1,0 +1,96 @@
+{
+  "//": "スライド(付録)のメタ情報。出力物(pptx・PDF・PNG)の代わりにコミットする。topic / title / slides / parts / source / tokensSha256 / export は meta.mjs が書く。手で書くのは status・canon・license・docswell だけ(references/setup.md)",
+  "topic": "guide",
+  "title": "AI に作らせるスライドの主役",
+  "status": "draft",
+  "slides": 58,
+  "parts": [
+    {
+      "file": "deck/p00.mjs",
+      "section": "はじめに",
+      "slides": 7
+    },
+    {
+      "file": "deck/p01.mjs",
+      "section": "Part 1 何も言わないと、どこが目立つか",
+      "slides": 5
+    },
+    {
+      "file": "deck/p02.mjs",
+      "section": "Part 2 主役をどう決めるか",
+      "slides": 8
+    },
+    {
+      "file": "deck/p03.mjs",
+      "section": "Part 3 どう頼み、どう直させるか",
+      "slides": 5
+    },
+    {
+      "file": "deck/p04.mjs",
+      "section": "Part 4 何をチェックに任せるか",
+      "slides": 6
+    },
+    {
+      "file": "deck/p05.mjs",
+      "section": "Part 5 どう目立たせるか",
+      "slides": 8
+    },
+    {
+      "file": "deck/p06.mjs",
+      "section": "Part 6 字の量とテンプレートで済むか",
+      "slides": 5
+    },
+    {
+      "file": "deck/p07.mjs",
+      "section": "Part 7 提出の前に、人が何を見るか",
+      "slides": 4
+    },
+    {
+      "file": "deck/p08.mjs",
+      "section": "付録",
+      "slides": 10
+    }
+  ],
+  "source": {
+    "sha256": "7b96fe9bb86a29357306830eb263252213560f2763e4db9a65a1d09b88d99dd9",
+    "files": [
+      "deck.json",
+      "deck/p00.mjs",
+      "deck/p01.mjs",
+      "deck/p02.mjs",
+      "deck/p03.mjs",
+      "deck/p04.mjs",
+      "deck/p05.mjs",
+      "deck/p06.mjs",
+      "deck/p07.mjs",
+      "deck/p08.mjs"
+    ]
+  },
+  "tokensSha256": "cc941659b7416b3186e32cc3749435997e6728420ef7515319d3bc711ccf0bca",
+  "canon": {
+    "name": "",
+    "repository": "",
+    "path": "",
+    "url": "",
+    "commit": "",
+    "version": "",
+    "confirmedAt": ""
+  },
+  "license": {
+    "canon": "",
+    "attribution": "",
+    "changes": ""
+  },
+  "docswell": {
+    "url": null,
+    "id": null,
+    "publishedAt": null,
+    "replacedAt": null
+  },
+  "export": {
+    "at": "2026-12-30",
+    "sourceSha256": "7b96fe9bb86a29357306830eb263252213560f2763e4db9a65a1d09b88d99dd9",
+    "slides": 58,
+    "pdfSha256": "58f89e5899153921b1f139a582273c7f145257e342c220cfd3ad35cb03c8b92a"
+  }
+}
